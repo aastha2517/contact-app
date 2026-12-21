@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Contacts - Digital Contact Management System</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <div class="app-layout">
+    <!-- Desktop & Mobile Collapsible Left Sidebar -->
+    <aside class="sidebar" aria-label="Main Navigation">
+      <a href="../index.html" class="sidebar-brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">ContactPulse</span>
+          <span class="brand-subtitle">Digital Diary</span>
+        </div>
+      </a>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-title">Navigation</div>
+        <a href="../index.html" class="nav-item">
+          <svg viewBox="0 0 24 24">
+            <rect x="3" y="3" width="7" height="7"></rect>
+            <rect x="14" y="3" width="7" height="7"></rect>
+            <rect x="14" y="14" width="7" height="7"></rect>
+            <rect x="3" y="14" width="7" height="7"></rect>
+          </svg>
+          <span>Dashboard</span>
+        </a>
+        <a href="contacts.html" class="nav-item">
+          <svg viewBox="0 0 24 24">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+          <span>All Contacts</span>
+        </a>
+        <a href="add-contact.html" class="nav-item">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="16"></line>
+            <line x1="8" y1="12" x2="16" y2="12"></line>
+          </svg>
+          <span>Add Contact</span>
+        </a>
+        <a href="favorite.html" class="nav-item">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z" />
+          </svg>
+          <span>Favorite Contacts</span>
+        </a>
+
+        <a href="search.html" class="nav-item active">
+          <svg viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span>Search</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="diary-banner">
+          <div class="diary-badge">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            Instant Lookup
+          </div>
+          <p>No more flipping back and forth through hundreds of handwritten pages. Find anyone in seconds.</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+      <!-- Topbar -->
+      <header class="topbar">
+        <div class="topbar-header">
+          <h1 class="topbar-title">Search Directory</h1>
+          <span class="topbar-subtitle">Instant lookup across names, numbers, emails, and diary notes</span>
+        </div>
+
+        <div class="topbar-actions">
+          <a href="add-contact.html" class="btn btn-primary btn-sm">
+            <svg viewBox="0 0 24 24">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+            <span>Add Contact</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Main Content Area -->
+      <main class="content-area">
+
+        <!-- Search Input Hero & Chips -->
+        <section class="search-hero" aria-label="Search and Filter Controls">
+          <form action="search.html" method="get">
+            <div class="search-input-large-wrap" id="search-input-box">
+              <svg class="search-hero-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input type="text" name="q" class="search-input-large"
+                placeholder="Search by name, phone (+91), email, company, or transcribed diary note..."
+                aria-label="Search query">
+            </div>
+          </form>
+        </section>
+
+        <!-- Search Results Count Banner -->
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px;">
+          <div>
+            <h2 style="font-size: 18px; color: var(--text-heading);">Search Results for <span id="search-word"></span>
+            </h2>
+            <p style="font-size: 13px; color: var(--text);">Found <strong id="matching-card">3</strong> matching
+              contacts</p>
+          </div>
+          <a href="contacts.html" class="btn btn-secondary btn-sm">Clear Search</a>
+        </div>
+
+        <!-- Table -->
+        <table class="contacts-table">
+          <thead>
+            <tr>
+              <th>Contact Name</th>
+              <th>Phone Number</th>
+              <th>Email Address</th>
+              <th>Favorite</th>
+              <th style="text-align: right;">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="all-contacts">
+
+          </tbody>
+        </table>
+      </main>
+
+      <!-- Light Footer -->
+      <footer class="footer">
+        <div>&copy; 2026 ContactPulse • Digital Contact Management System</div>
+        <div class="footer-links">
+          <a href="../index.html">Dashboard</a>
+          <a href="contacts.html">All Contacts</a>
+          <a href="add-contact.html">Add Contact</a>
+          <a href="favorite.html">Favorite Contacts</a>
+          <a href="search.html">Search</a>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       CSS-ONLY DELETE MODALS FOR SEARCH RESULTS (:TARGET)
+       ====================================================================== -->
+
+  <!-- Modal 1: -->
+  <div class="modal" id="delete-search" role="dialog" aria-modal="true" aria-labelledby="modal-title-1">
+    <a href="#search.html" class="modal-close-layer" aria-label="Close dialog"></a>
+    <div class="modal-card">
+      <a href="search.html" class="modal-close-btn" aria-label="Close" id="close-btn-model">&times;</a>
+      <div class="modal-icon-wrap">
+        <svg viewBox="0 0 24 24">
+          <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+          <line x1="12" y1="9" x2="12" y2="13"></line>
+          <line x1="12" y1="17" x2="12.01" y2="17"></line>
+        </svg>
+      </div>
+      <h3 id="modal-title-1" class="modal-title">Delete this contact?</h3>
+      <div class="modal-contact-summary">
+        <div class="avatar avatar-sm avatar-blue" id="name-letter-model">AS</div>
+        <div class="modal-contact-info">
+          <span class="modal-contact-name" id="name-model">Aarav Sharma</span>
+          <span class="modal-contact-phone" id="mobile-model">+91 98201 45678</span>
+        </div>
+      </div>
+      <p class="modal-desc">This action cannot be undone.</p>
+      <div class="modal-actions">
+        <a href="search.html" class="btn btn-outline" id="Cancel-btn-model">Cancel</a>
+        <a href="search.html" class="btn btn-danger" id="conform-btn-model">Yes, Delete</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/search.js"></script>
+</body>
+
+</html>

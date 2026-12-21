@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Profile - Digital Contact Management System</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <div class="app-layout">
+    <!-- Desktop & Mobile Collapsible Left Sidebar -->
+    <aside class="sidebar" aria-label="Main Navigation">
+      <a href="../index.html" class="sidebar-brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">ContactPulse</span>
+          <span class="brand-subtitle">Digital Diary</span>
+        </div>
+      </a>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-title">Navigation</div>
+        <a href="../index.html" class="nav-item">
+          <svg viewBox="0 0 24 24">
+            <rect x="3" y="3" width="7" height="7"></rect>
+            <rect x="14" y="3" width="7" height="7"></rect>
+            <rect x="14" y="14" width="7" height="7"></rect>
+            <rect x="3" y="14" width="7" height="7"></rect>
+          </svg>
+          <span>Dashboard</span>
+        </a>
+        <a href="contacts.html" class="nav-item active">
+          <svg viewBox="0 0 24 24">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+          <span>All Contacts</span>
+          <span class="nav-badge">148</span>
+        </a>
+        <a href="add-contact.html" class="nav-item">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="16"></line>
+            <line x1="8" y1="12" x2="16" y2="12"></line>
+          </svg>
+          <span>Add Contact</span>
+        </a>
+        <a href="pages/favorite.html" class="nav-item">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z" />
+          </svg>
+          <span>Favorite Contacts</span>
+        </a>
+        <a href="search.html" class="nav-item">
+          <svg viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span>Search</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="diary-banner">
+          <div class="diary-badge">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            Complete Record
+          </div>
+          <p>Consolidated digital contact profile card with direct calling, emailing, and editing actions.</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+      <!-- Topbar -->
+      <header class="topbar">
+        <div class="topbar-header">
+          <h1 class="topbar-title">Contact Profile</h1>
+          <span class="topbar-subtitle"><a href="contacts.html" style="color: var(--text);">Contacts</a> &rsaquo; <span
+              id="breadcrumb-name">Aarav Sharma</span></span>
+        </div>
+
+        <form action="search.html" method="get" class="topbar-search-form">
+          <svg class="topbar-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" name="q" class="topbar-search-input" placeholder="Search contacts..."
+            aria-label="Search contacts">
+        </form>
+
+        <div class="topbar-actions">
+          <a href="contacts.html" class="btn btn-neutral-outline btn-sm">
+            <svg viewBox="0 0 24 24">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            <span>Back to Contacts</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Main Content Area -->
+      <main class="content-area">
+
+        <!-- Top Profile Card -->
+        <section class="profile-card" aria-label="Contact Summary">
+          <div class="profile-main">
+            <!-- Large Avatar -->
+            <div class="avatar avatar-xl avatar-blue" id="detail-avatar">AS</div>
+            <div class="profile-meta">
+              <h1 id="detail-fullname">Aarav Sharma</h1>
+            </div>
+          </div>
+
+          <!-- Quick Action Buttons -->
+          <div class="profile-actions">
+            <a href="tel:+919820145678" id="detail-call-btn" class="btn btn-secondary" title="Call primary phone">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                </path>
+              </svg>
+              <span>Call</span>
+            </a>
+            <a href="mailto:aarav.sharma@techcorp.in" id="detail-email-btn" class="btn btn-secondary"
+              title="Send email">
+              <svg viewBox="0 0 24 24">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>Email</span>
+            </a>
+            <a href="edit-contact.html" id="detail-edit-btn" class="btn btn-neutral-outline" title="Edit Contact">
+              <svg viewBox="0 0 24 24">
+                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+              </svg>
+              <span>Edit</span>
+            </a>
+            <a href="#delete-contact" class="btn btn-danger-outline" title="Delete Contact">
+              <svg viewBox="0 0 24 24">
+                <polyline points="3 6 5 6 21 6"></polyline>
+                <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+              </svg>
+              <span>Delete</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Information Grid: Strictly details captured in add-contact.js -->
+        <div class="details-grid">
+
+          <!-- Left Column: Communication Details -->
+          <div>
+            <section class="info-section">
+              <h2 class="info-section-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                  </path>
+                </svg>
+                Communication Details
+              </h2>
+
+              <div class="info-row">
+                <span class="info-label">Primary Mobile:</span>
+                <span class="info-value">
+                  <a href="tel:+919820145678" id="detail-phone">+91 98201 45678</a>
+                </span>
+              </div>
+
+              <div class="info-row">
+                <span class="info-label">Alternate Phone:</span>
+                <span class="info-value">
+                  <a href="tel:+912226543210" id="detail-alt-phone">+91 22 2654 3210</a>
+                </span>
+              </div>
+
+              <div class="info-row">
+                <span class="info-label">Email Address:</span>
+                <span class="info-value">
+                  <a href="mailto:aarav.sharma@techcorp.in" id="detail-email">aarav.sharma@techcorp.in</a>
+                </span>
+              </div>
+            </section>
+          </div>
+
+          <!-- Right Column: Work & Organization Details -->
+          <div>
+            <section class="info-section">
+              <h2 class="info-section-title">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                  <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                </svg>
+                Work &amp; Organization
+              </h2>
+
+              <div class="info-row">
+                <span class="info-label">Name:</span>
+                <span class="info-value" id="detail-name">Aarav Sharma</span>
+              </div>
+
+              <div class="info-row">
+                <span class="info-label">Company Name:</span>
+                <span class="info-value" id="detail-company">TechCorp Solutions India</span>
+              </div>
+
+              <div class="info-row">
+                <span class="info-label">Job Title / Role:</span>
+                <span class="info-value" id="detail-job">Senior Product Manager</span>
+              </div>
+            </section>
+          </div>
+
+        </div>
+      </main>
+
+      <!-- Light Footer -->
+      <footer class="footer">
+        <div>&copy; 2026 ContactPulse • Digital Contact Management System</div>
+        <div class="footer-links">
+          <a href="../index.html">Dashboard</a>
+          <a href="contacts.html">All Contacts</a>
+          <a href="add-contact.html">Add Contact</a>
+          <a href="favorite.html">Favorite Contacts</a>
+          <a href="search.html">Search</a>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       DELETE MODAL FOR CONTACT DETAILS PAGE
+       ====================================================================== -->
+  <!-- <div class="modal" id="delete-contact" role="dialog" aria-modal="true" aria-labelledby="modal-details-title">
+    <a href="#" class="modal-close-layer" aria-label="Close modal dialog"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close modal">&times;</a>
+      <div class="modal-icon-wrap">
+        <svg viewBox="0 0 24 24">
+          <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+          <line x1="12" y1="9" x2="12" y2="13"></line>
+          <line x1="12" y1="17" x2="12.01" y2="17"></line>
+        </svg>
+      </div>
+      <h3 id="modal-details-title" class="modal-title">Delete this contact?</h3>
+      <div class="modal-contact-summary">
+        <div class="avatar avatar-sm avatar-blue" id="modal-delete-letter">AS</div>
+        <div class="modal-contact-info">
+          <span class="modal-contact-name" id="modal-delete-name">Aarav Sharma</span>
+          <span class="modal-contact-phone" id="modal-delete-phone">+91 98201 45678</span>
+        </div>
+      </div>
+      <p class="modal-desc">This action cannot be undone.</p>
+      <div class="modal-actions">
+        <a href="#" class="btn btn-outline">Cancel</a>
+        <a href="contacts.html" id="modal-delete-confirm" class="btn btn-danger">Yes, Delete</a>
+      </div>
+    </div>
+  </div> -->
+
+  <script src="../js/read-contact.js"></script>
+
+
+</body>
+
+</html>

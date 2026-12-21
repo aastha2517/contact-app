@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Digital Contact Management System</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="app-layout">
+    <!-- Desktop & Mobile Collapsible Left Sidebar -->
+    <aside class="sidebar" aria-label="Main Navigation">
+      <a href="index.html" class="sidebar-brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">ContactPulse</span>
+          <span class="brand-subtitle">Digital Diary</span>
+        </div>
+      </a>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-title">Navigation</div>
+        <a href="index.html" class="nav-item active">
+          <svg viewBox="0 0 24 24">
+            <rect x="3" y="3" width="7" height="7"></rect>
+            <rect x="14" y="3" width="7" height="7"></rect>
+            <rect x="14" y="14" width="7" height="7"></rect>
+            <rect x="3" y="14" width="7" height="7"></rect>
+          </svg>
+          <span>Dashboard</span>
+        </a>
+        <a href="pages/contacts.html" class="nav-item">
+          <svg viewBox="0 0 24 24">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+          <span>All Contacts</span>
+        </a>
+        <a href="pages/add-contact.html" class="nav-item">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="16"></line>
+            <line x1="8" y1="12" x2="16" y2="12"></line>
+          </svg>
+          <span>Add Contact</span>
+        </a>
+        <a href="pages/favorite.html" class="nav-item">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="16"></line>
+            <line x1="8" y1="12" x2="16" y2="12"></line>
+          </svg>
+          <span>Favorite Contacts</span>
+        </a>
+        <a href="pages/search.html" class="nav-item">
+          <svg viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span>Search</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="diary-banner">
+          <div class="diary-badge">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            Diary Digitized
+          </div>
+          <p>Replaced physical paper notebook. Zero risk of losing numbers, instantly searchable.</p>
+        </div>
+      </div>
+    </aside>
+    
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+      <!-- Topbar -->
+      <header class="topbar">
+        <div class="topbar-header">
+          <h1 class="topbar-title">Dashboard</h1>
+          <span class="topbar-subtitle">Physical diary digitized & organized</span>
+        </div>
+
+        <div class="topbar-actions">
+          <a href="pages/add-contact.html" class="btn btn-primary btn-sm">
+            <svg viewBox="0 0 24 24">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+            <span>Add Contact</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Main Content Area -->
+      <main class="content-area">
+        <!-- Welcome Hero Banner -->
+        <section class="welcome-banner" aria-label="Welcome Overview">
+          <div class="welcome-content">
+            <h1>Digital Contact Notebook</h1>
+            <p>Welcome to your personal contact headquarters. Quickly search family, friends, office colleagues, and
+              emergency helplines without thumbing through physical paper pages.</p>
+          </div>
+          <div class="welcome-actions">
+            <a href="pages/add-contact.html" class="btn btn-primary">
+              <svg viewBox="0 0 24 24">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+              </svg>
+              <span>New Contact</span>
+            </a>
+            <a href="pages/contacts.html" class="btn btn-secondary">
+              <span>View All Contacts</span>
+            </a>
+            <a href="pages/search.html" class="btn btn-neutral-outline">
+              <svg viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <span>Search</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Stats Overview Cards -->
+        <section class="stats-grid" aria-label="Quick Statistics">
+          <!-- Total Contacts -->
+          <div class="stat-card">
+            <div class="stat-icon blue">
+              <svg viewBox="0 0 24 24" stroke="currentColor">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <div class="stat-info">
+              <span class="stat-label">Total Contacts</span>
+              <span class="stat-value" id="total-contact">0</span>
+              <span class="stat-trend">+12 this month</span>
+            </div>
+          </div>
+
+          <!-- Favorites -->
+          <div class="stat-card">
+            <div class="stat-icon amber">
+              <svg viewBox="0 0 24 24" stroke="currentColor">
+                <polygon
+                  points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                </polygon>
+              </svg>
+            </div>
+            <div class="stat-info">
+              <span class="stat-label">Favorites</span>
+              <span class="stat-value" id="total-fav">0</span>
+              <span class="stat-trend">Starred for quick call</span>
+            </div>
+          </div>
+
+          <!-- Recently Added -->
+          <div class="stat-card">
+            <div class="stat-icon green">
+              <svg viewBox="0 0 24 24" stroke="currentColor">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <div class="stat-info">
+              <span class="stat-label">Recently Added</span>
+              <span class="stat-value" id="total-recently">0</span>
+              <span class="stat-trend">Within last 7 days</span>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- Recently Added Contacts Section -->
+        <section class="card" aria-label="Recently Added Contacts">
+          <div class="card-header">
+            <div class="card-title-group">
+              <h2 class="card-title">Recently Added Contacts</h2>
+              <span class="card-subtitle">Latest entries transferred from your paper notebook</span>
+            </div>
+            <a href="pages/contacts.html" class="btn btn-secondary btn-sm">
+              <span>View All <span id="view-contacts"></span></span>
+              <svg viewBox="0 0 24 24">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <div class="table-responsive">
+            <table class="contacts-table">
+              <thead>
+                <tr>
+                  <th>Contact Name</th>
+                  <th>Phone Number</th>
+                  <th>Email</th>
+                  <th>Category</th>
+                  <th style="text-align: right;">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="all-contacts">
+
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+
+      <!-- Light Footer -->
+      <footer class="footer">
+        <div>&copy; 2026 ContactPulse • Digital Contact Management System</div>
+        <div class="footer-links">
+          <a href="index.html">Dashboard</a>
+          <a href="pages/contacts.html">All Contacts</a>
+          <a href="pages/add-contact.html">Add Contact</a>
+          <a href="pages/favorite.html">Favorite Contacts</a>
+          <a href="pages/search.html">Search</a>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       CSS-ONLY DELETE MODALS (DASHBOARD CONTACTS)
+       ====================================================================== -->
+
+  <!-- Modal -->
+  <div class="modal" id="delete-1" role="dialog" aria-modal="true" aria-labelledby="modal-title-dash-1">
+    <a href="#" class="modal-close-layer" aria-label="Close modal dialog"></a>
+    <div class="modal-card">
+      <a href="#" class="modal-close-btn" aria-label="Close modal" id="close-btn-model">&times;</a>
+      <div class="modal-icon-wrap">
+        <svg viewBox="0 0 24 24">
+          <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+          <line x1="12" y1="9" x2="12" y2="13"></line>
+          <line x1="12" y1="17" x2="12.01" y2="17"></line>
+        </svg>
+      </div>
+      <h3 id="modal-title-dash-1" class="modal-title">Delete this contact?</h3>
+      <div class="modal-contact-summary">
+        <div class="avatar avatar-sm avatar-blue" id="name-letter-model">AS</div>
+        <div class="modal-contact-info">
+          <span class="modal-contact-name" id="name-model">Aarav Sharma</span>
+          <span class="modal-contact-phone" id="mobile-model">+91 98201 45678</span>
+        </div>
+      </div>
+      <p class="modal-desc">This action cannot be undone.</p>
+      <div class="modal-actions">
+        <a href="#" class="btn btn-outline" id="Cancel-btn-model">Cancel</a>
+        <a href="index.html" class="btn btn-danger" id="conform-btn-model">Yes, Delete</a>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <script src="./js/home.js"></script>
+</body>
+
+</html>

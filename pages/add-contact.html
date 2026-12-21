@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add New Contact - Digital Contact Management System</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+  <div class="app-layout">
+    <!-- Desktop & Mobile Collapsible Left Sidebar -->
+    <aside class="sidebar" aria-label="Main Navigation">
+      <a href="../index.html" class="sidebar-brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">ContactPulse</span>
+          <span class="brand-subtitle">Digital Diary</span>
+        </div>
+      </a>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-title">Navigation</div>
+        <a href="../index.html" class="nav-item">
+          <svg viewBox="0 0 24 24">
+            <rect x="3" y="3" width="7" height="7"></rect>
+            <rect x="14" y="3" width="7" height="7"></rect>
+            <rect x="14" y="14" width="7" height="7"></rect>
+            <rect x="3" y="14" width="7" height="7"></rect>
+          </svg>
+          <span>Dashboard</span>
+        </a>
+        <a href="contacts.html" class="nav-item">
+          <svg viewBox="0 0 24 24">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+          <span>All Contacts</span>
+        </a>
+        <a href="add-contact.html" class="nav-item active">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="16"></line>
+            <line x1="8" y1="12" x2="16" y2="12"></line>
+          </svg>
+          <span>Add Contact</span>
+        </a>
+        <a href="favorite.html" class="nav-item">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path
+              d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8z" />
+          </svg>
+          <span>Favorite Contacts</span>
+        </a>
+        <a href="search.html" class="nav-item">
+          <svg viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <span>Search</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="diary-banner">
+          <div class="diary-badge">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+            Paperless Record
+          </div>
+          <p>Quickly transcribe new visiting cards or handwritten diary notes into your permanent digital address book.
+          </p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Wrapper -->
+    <div class="main-wrapper">
+      <!-- Topbar -->
+      <header class="topbar">
+        <div class="topbar-header">
+          <h1 class="topbar-title">Add New Contact</h1>
+          <span class="topbar-subtitle">Create a clean, permanent digital record</span>
+        </div>
+
+        <div class="topbar-actions">
+          <a href="contacts.html" class="btn btn-neutral-outline btn-sm">
+            <svg viewBox="0 0 24 24">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+            <span>Cancel</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Main Content Area -->
+      <main class="content-area">
+        <div class="form-container">
+          <div class="card-header" style="margin-bottom: 24px;">
+            <div class="card-title-group">
+              <h2 class="card-title">Contact Information Form</h2>
+              <span class="card-subtitle">Fill in the contact details below. Required fields are marked with <span
+                  class="required">*</span></span>
+            </div>
+          </div>
+
+          <form id="contact-form" method="get">
+            <div class="form-grid">
+
+              <!-- First Name -->
+              <div class="form-group">
+                <label for="first-name" class="form-label">
+                  First Name <span class="required">*</span>
+                </label>
+                <input type="text" id="first-name" name="first_name" class="form-control">
+                <span class="form-hint" id="fname-error-msg">Enter the person's given name</span>
+              </div>
+
+              <!-- Last Name -->
+              <div class="form-group">
+                <label for="last-name" class="form-label">
+                  Last Name <span class="required">*</span>
+                </label>
+                <input type="text" id="last-name" name="last_name" class="form-control">
+                <span class="form-hint" id="lname-error-msg">Enter the person's surname or family name</span>
+              </div>
+
+              <!-- Phone -->
+              <div class="form-group">
+                <label for="phone" class="form-label">
+                  Primary Phone Number <span class="required">*</span>
+                </label>
+                <input type="tel" id="phone" name="phone" class="form-control"
+                  title="Please enter a valid phone number, e.g. +91 98201 45678">
+                <span class="form-hint" id="phone-error-msg">Primary mobile or landline number</span>
+              </div>
+
+              <!-- Alternate Phone -->
+              <div class="form-group">
+                <label for="alt-phone" class="form-label">
+                  Alternate Phone Number
+                </label>
+                <input type="tel" id="alt-phone" name="alt_phone" class="form-control">
+                <span class="form-hint" id="alt-phone-error-msg">Office, home, or emergency secondary number</span>
+              </div>
+
+              <!-- Email -->
+              <div class="form-group">
+                <label for="email" class="form-label">
+                  Email Address <span class="required">*</span>
+                </label>
+                <input type="text" id="email" name="email" class="form-control"
+                  placeholder="e.g. aarav.sharma@domain.in">
+                <span class="form-hint" id="email-error-msg">Primary personal or professional email address</span>
+              </div>
+
+              <!-- Company -->
+              <div class="form-group">
+                <label for="company" class="form-label">
+                  Company / Organization
+                </label>
+                <input type="text" id="company" name="company" class="form-control">
+                <span class="form-hint" id="company-error-msg">Company Name</span>
+              </div>
+
+              <!-- Job Title -->
+              <div class="form-group">
+                <label for="job-title" class="form-label">
+                  Job Title / Designation
+                </label>
+                <input type="text" id="job-title" name="job_title" class="form-control">
+                <span class="form-hint" id="job-error-msg">Job Title , Designation</span>
+              </div>
+            </div>
+
+            <!-- Form Actions -->
+            <div class="form-actions">
+              <a href="contacts.html" class="btn btn-neutral-outline">
+                Cancel
+              </a>
+              <button type="submit" class="btn btn-success" id="submit-btn">
+                <svg viewBox="0 0 24 24">
+                  <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+                  <polyline points="17 21 17 13 7 13 7 21"></polyline>
+                  <polyline points="7 3 7 8 15 8"></polyline>
+                </svg>
+                <span>Save Contact</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </main>
+
+      <!-- Light Footer -->
+      <footer class="footer">
+        <div>&copy; 2026 ContactPulse • Digital Contact Management System</div>
+        <div class="footer-links">
+          <a href="../index.html">Dashboard</a>
+          <a href="contacts.html">All Contacts</a>
+          <a href="add-contact.html">Add Contact</a>
+          <a href="favorite.html">Favorite Contacts</a>
+          <a href="search.html">Search</a>
+        </div>
+      </footer>
+    </div>
+  </div>
+  <script src="../js/add-contact.js"></script>
+</body>
+
+</html>
