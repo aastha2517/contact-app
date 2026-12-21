@@ -1,8 +1,10 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4b6e54d9-10b8-428f-b43e-a0fa40158447" />ContactPulse – Digital Contact Management System
+ContactPulse – Digital Contact Management System
 
 A multi-page contact management web application built using HTML5, CSS3, and JavaScript. ContactPulse helps users organize personal and professional contacts with CRUD operations, search functionality, and favorite contact management.
 
 Explaination URL : https://drive.google.com/drive/folders/1udufY7yJ9PMddGidqbQs5Qr_IdW5NZ9F?usp=sharing
+
+
 <img width="1920" height="1080" alt="home-contact" src="https://github.com/user-attachments/assets/9ba9345e-730c-4404-a6e2-1a23cee0b054" />
 
 Features
