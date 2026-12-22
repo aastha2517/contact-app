@@ -95,21 +95,25 @@ contact-management/
 │
 ├── index.html
 │
-├── pages/
-│   ├── contacts.html
-│   ├── add-contact.html
-│   ├── edit-contact.html
-│   ├── contact-details.html
-│   ├── search.html
-│   └── favorite.html
-│
 ├── css/
 │   └── style.css
 │
 ├── js/
-│   └── script.js
+│   ├── add-contact.js
+│   ├── contact-details.js
+│   ├── edit-contact.js
+│   ├── favorite.js
+│   ├── home.js
+│   ├── read-contact.js
+│   └── search.js
 │
-└── README.md
+├── pages/
+│   ├── add-contact.html
+│   ├── contact-details.html
+│   ├── contacts.html
+│   ├── edit-contact.html
+│   ├── favorite.html
+│   └── search.html
 ```
 
 
